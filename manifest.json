@@ -1,0 +1,9 @@
+{
+  "id": "content-distributor",
+  "name": "Content Distributor",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Multi-platform content distribution — format your notes for WeChat Official Account, Zhihu, and Xiaohongshu, then copy & paste with one click.",
+  "author": "Content Distributor",
+  "isDesktopOnly": false
+}

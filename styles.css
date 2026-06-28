@@ -1,0 +1,15 @@
+/* Content Distributor Plugin Styles */
+
+.content-distributor-modal .modal-close-button {
+  z-index: 100;
+}
+
+.content-distributor-modal iframe {
+  background: #fff;
+}
+
+/* Dark mode adjustments */
+.theme-dark .content-distributor-modal iframe {
+  /* iframe content has its own inline styles,
+     but we ensure the container looks right */
+}

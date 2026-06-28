@@ -1,0 +1,32 @@
+{
+  "name": "obsidian-content-distributor",
+  "version": "1.0.0",
+  "description": "Multi-platform content distribution plugin for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "wechat",
+    "zhihu",
+    "xiaohongshu"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.21.0",
+    "obsidian": "^1.7.0",
+    "tslib": "^2.6.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13"
+  }
+}
